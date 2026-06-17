@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.pycache/
+
+# Environment files (contain secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Build output
+dist/
+build/
+.vite/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Large model files — stored locally only
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+
+# Ollama models
+.ollama/
+
+# HuggingFace cache
+.cache/
+
+# Database dumps (contain patient data)
+*.sql.bak
+*.dump
